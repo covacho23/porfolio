@@ -1,0 +1,169 @@
+/*ABOUT.TSX*/
+.about {
+  padding: 120px 64px;
+}
+
+section {
+  scroll-margin-top: 20px;
+}
+
+.about h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 2px;
+  background: white;
+  margin-top: 16px;
+}
+
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+}
+
+/* ----- TEXTO ----- */
+
+.aboutme p {
+  color: #aaa;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+/* ----- IDIOMAS ----- */
+
+.languages-card {
+  margin-top: 40px;
+  padding: 24px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 20px;
+}
+
+.language-group {
+  margin-top: 16px;
+}
+
+.language-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.language-bar {
+  height: 6px;
+  background: #1a1a1a;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.language-level {
+  height: 100%;
+  background: white;
+  border-radius: 999px;
+}
+
+.level-100 { width: 100%; }
+.level-70 { width: 70%; }
+
+/* ----- TECNOLOGÍAS ----- */
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.grup_tecno {
+  padding: 24px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.grup_tecno h3 {
+  margin-bottom: 16px;
+  text-align: center
+}
+
+.grup_tecno ul {
+  list-style: none;
+  color: #aaa;
+}
+
+.grup_tecno li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Iconos base */
+.tech-icon {
+  font-size: 1.1rem;
+  min-width: 20px;
+}
+
+
+.tech-icon-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+
+
+.html { color: #e34f26; }
+.css { color: #1572b6; }
+.js { color: #f7df1e; }
+.ts { color: #3178c6; }
+.react { color: #61dafb; }
+.tailwind { color: #38bdf8; }
+
+.node { color: #3c873a; }
+.python { color: #3776ab; }
+.php { color: #777bb4; }
+
+.oracle { color: #f80000; }
+.mongo { color: #47a248; }
+.postgres { color: #336791; }
+
+.git { color: #f1502f; }
+.postman { color: #ff6c37; }
+.wordpress { color: #21759b; }
+.odoo { color: #a24689; }
+.notion { color: #000000;}
+
+
+.project-card,
+.languages-card,
+.grup_tecno {
+  background: rgba(255, 255, 255, 0.045);
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.4),
+    inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+
+/* ----- RESPONSIVE ----- */
+
+@media (max-width: 1024px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .about {
+    padding: 96px 24px;
+  }
+
+  .about h2 {
+    font-size: 2.4rem;
+  }
+
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+}

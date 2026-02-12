@@ -1,0 +1,153 @@
+section {
+  scroll-margin-top: 20px;
+}
+
+#contact {
+  padding: 160px 24px;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.06);
+
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+#contact::before {
+  content: "";
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 600px;
+  height: 400px;
+  background: radial-gradient(
+    circle,
+    rgba(255,255,255,0.06),
+    transparent 60%
+  );
+  filter: blur(80px);
+  z-index: -1;
+}
+
+#contact h2 {
+  font-size: clamp(2.8rem, 5vw, 3.5rem);
+  margin-bottom: 32px;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+}
+
+#contact p {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto 12px auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.redes-sociales {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-divider {
+  width: 60px;
+  height: 2px;
+  margin: 0 auto 40px auto;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255,255,255,0.4),
+    transparent
+  );
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 14px 32px;
+  border-radius: 999px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.06),
+    rgba(255,255,255,0.02)
+  );
+
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+
+  transition: all 0.35s cubic-bezier(.22,1,.36,1);
+}
+
+.social-link:hover {
+  transform: translateY(-4px);
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow:
+    0 10px 30px rgba(0,0,0,0.4),
+    0 0 40px rgba(255,255,255,0.05);
+}
+
+.social-link:hover .icon {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  display: inline-block;
+  background-size: contain;
+  background-repeat: no-repeat;
+  opacity: 0.9;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.icon.github {
+  background-image: url("data:image/svg+xml,%3Csvg fill='white' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C5.372 0 0 5.372 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.26.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.385-1.333-1.753-1.333-1.753-1.09-.745.083-.73.083-.73 1.205.085 1.84 1.237 1.84 1.237 1.07 1.835 2.805 1.305 3.49.997.108-.774.418-1.305.762-1.605-2.665-.3-5.467-1.335-5.467-5.93 0-1.31.47-2.38 1.236-3.22-.124-.303-.536-1.523.117-3.176 0 0 1.008-.322 3.3 1.23a11.52 11.52 0 013.003-.404c1.02.005 2.046.138 3.003.404 2.29-1.552 3.295-1.23 3.295-1.23.655 1.653.243 2.873.12 3.176.77.84 1.235 1.91 1.235 3.22 0 4.61-2.807 5.625-5.48 5.92.43.37.814 1.1.814 2.22 0 1.606-.014 2.898-.014 3.293 0 .32.217.694.825.576C20.565 21.795 24 17.298 24 12c0-6.628-5.372-12-12-12z'/%3E%3C/svg%3E");
+}
+
+.icon.linkedin {
+  background-image: url("data:image/svg+xml,%3Csvg fill='white' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.28c-.966 0-1.75-.793-1.75-1.77s.784-1.77 1.75-1.77c.965 0 1.75.793 1.75 1.77s-.785 1.77-1.75 1.77zm13.5 11.28h-3v-5.5c0-1.32-.48-2.22-1.68-2.22-0.92 0-1.46.62-1.7 1.22-.09.22-.11.53-.11.85v5.65h-3v-10h3v1.35c.4-.62 1.12-1.5 2.74-1.5 2 0 3.5 1.3 3.5 4.1v6.05z'/%3E%3C/svg%3E");
+}
+
+.icon.email {
+  background-image: url("data:image/svg+xml,%3Csvg fill='white' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z'/%3E%3C/svg%3E");
+}
+
+.social-link:nth-child(1):hover {
+  box-shadow: 0 0 40px rgba(255, 70, 70, 0.312);
+}
+
+.social-link:nth-child(2):hover {
+  box-shadow: 0 0 40px rgba(0, 120, 255, 0.25);
+}
+
+.social-link:nth-child(3):hover {
+  box-shadow: 0 0 40px rgba(255,255,255,0.15);
+}
+
+
+@media (max-width: 768px) {
+  #contact {
+    padding: 96px 24px;
+  }
+
+  .redes-sociales {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .social-link {
+    padding: 10px 24px;
+    font-size: 1rem;
+  }
+}
